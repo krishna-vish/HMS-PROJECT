@@ -1,0 +1,132 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  
+  background-color:#9929EA;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+  
+}
+.row {
+  display: flex;           
+  flex-direction: row;     
+  gap: 16px;              
+  align-items: stretch; 
+  flex-wrap: nowrap;        
+  overflow-x: hidden;
+  
+}
+.child {
+  flex: 1 ;              
+  min-width: 380px;        
+}
+.container {
+  width: 100%;                
+  max-width: 1200px;         
+  margin: auto;
+  padding: 20px;
+  overflow-x: hidden;
+
+  background-color: #FFE0B2;
+  border-radius: 30px;
+
+  animation: fadeIn 0.5s ease-in-out;
+  box-sizing: content-box;     /* Prevent overflow on padding */
+}
+
+.card {
+  background-color: #BBE0EF;
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  margin: 30px 0;
+  height: auto;
+  border-color: black;
+  border-radius: 40px;
+  border-spacing: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.18);
+}
+
+input, select {
+  
+  display: block;
+  margin: 15px 0;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid ;
+  font-size: 15px;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.4);
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: cyan;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #0056b3, #003f7f);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+ul {
+  list-style: none;
+  padding: 10px 0;
+}
+
+li {
+  background:lightblue;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-left: 5px solid #007bff;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+h1 {
+  text-align: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin-bottom: 30px;
+  font-size: 50px;
+  color: black ;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0px); }
+}
+

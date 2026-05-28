@@ -1,0 +1,53 @@
+.workspace {
+  width: 100%;
+ 
+  display: grid;
+  grid-template-rows: auto 1fr;
+  overflow: hidden;
+  gap: 10;
+  box-sizing: border-box;
+}
+
+.top-grid {
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10%;
+  
+  width: 100%;
+}
+
+.bottom-scroll {
+  width: 100%;
+  overflow-y: auto;
+}
+
+.card {
+  border: 2px solid black;
+  margin: 0;
+  padding: 12px;
+  border-radius: 10px;
+  width: 100%;
+  
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.card h3 {
+  margin: 0;
+  padding-bottom: 10px;
+  
+}
+
+
+
+@media (max-width: 768px) {
+  .top-grid {
+    grid-template-columns: 1fr;  /* stack vertically */
+    gap: 15px;
+  }
+
+  .workspace {
+    grid-template-rows: auto auto 1fr;
+  }
+}
